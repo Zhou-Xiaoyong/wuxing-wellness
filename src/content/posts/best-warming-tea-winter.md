@@ -91,3 +91,4 @@ If most of those fit, a well-chosen warming blend is an easy, low-risk addition 
 - Make the soup version with the [Black Bean Kidney Soup recipe](/recipes/black-bean-kidney-soup/).
 - Chasing the feeling past the teacup? [Warming Foods for Cold Hands and Feet](/blog/warming-foods-for-cold-hands-feet/) covers the food, the movement, and the warning signs worth a doctor's visit.
 - Wind down with [Best Natural Sleep Tea](/blog/best-sleep-tea-natural/).
+- Planning the weeks before the holiday rather than the day of it: [Three Weeks Before Christmas](/blog/three-weeks-before-christmas/).
