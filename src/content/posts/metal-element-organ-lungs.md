@@ -95,6 +95,7 @@ Four or more checks suggests the lungs are a loud voice in your system. One or t
 - For the gathering qi mentioned once above, and the two places it can be measured: [How to Strengthen the Lungs](/blog/how-to-strengthen-lungs-chinese-medicine/).
 - Go deeper in [Metal Element Meaning in Chinese Medicine](/blog/metal-element-meaning-tcm/) for the whole Metal picture.
 - For the seasonal playbook, read [Metal Element and Autumn Lungs](/blog/metal-element-autumn-lungs/) or the practical [Autumn Lung Care](/blog/autumn-lung-care/) guide.
+- For the December version of the boundary argument: [The Christmas Cold Lands in the Last Week](/blog/christmas-cold-defense/).
 - See how the organ maps across all five phases in [The Five Elements Organs Chart](/blog/five-elements-organs-chart/).
 - Try the [Pear & Snow Fungus Soup](/recipes/pear-snow-fungus-soup/) as a simple autumn ritual.
 - For the bare-bones version of the same bowl — no fruit, one mushroom, an hour on the stove — see [Snow Fungus Soup](/recipes/snow-fungus-soup-benefits/).

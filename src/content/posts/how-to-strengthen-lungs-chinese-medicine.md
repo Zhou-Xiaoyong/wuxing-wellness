@@ -93,5 +93,6 @@ Four or more, and take the two numbers before you take any supplement. Two or fe
 - The organ page, where the jobs of the lung are laid out: [Metal Element & the Lungs](/blog/metal-element-organ-lungs/).
 - For the direction the breath is supposed to travel: [How to Balance the Metal Element](/blog/how-to-balance-metal-element/).
 - The other half of this handoff, and its ten-day clock: [How to Support the Spleen](/blog/how-to-support-spleen-chinese-medicine/).
+- The season that tests the boundary, and the sleep study behind it: [The Christmas Cold Lands in the Last Week](/blog/christmas-cold-defense/).
 
 Start with the flight of stairs you already climb. Same pace, one week apart, the number written down. Eight weeks from today, the difference between your two figures will be a fact about your body rather than an opinion about your breathing.
