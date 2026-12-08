@@ -83,3 +83,4 @@ Three or more checks suggests your Earth is getting more sugar than it wants and
 - Not sure Earth is your baseline? The [five-element personality test](/quizzes/five-elements-personality-test/) takes two minutes.
 - Put that sweet to work rebuilding energy: [Foods to Boost Qi Energy](/blog/foods-to-boost-qi-energy/) turns the Earth pantry into a three-day plan.
 - The yellow corner of the five-color map: [Yellow Foods for the Spleen](/blog/yellow-foods-spleen-tcm/) walks through the Earth-color pantry.
+- The same argument at the one time of year it gets tested daily, with a tin on the counter from the 6th to the 31st: [The Tin on the Counter](/blog/christmas-cookie-tin/).
