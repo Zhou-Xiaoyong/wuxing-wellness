@@ -88,3 +88,4 @@ Four or more checks means Fire is running hot for you, and the intervention is l
 - For the seasonal playbook, read [Fire Element & the Summer Heart](/blog/fire-element-summer-heart/) or the practical [Summer Cooling Foods in Chinese Wellness](/blog/summer-cooling-foods-chinese/).
 - Try the calming [Longan & Lily Bulb Tea](/recipes/longan-lily-tea/) as an evening ritual for an unsettled spirit.
 - The flavor angle: [Bitter Foods in Chinese Medicine](/blog/bitter-foods-heart-chinese-medicine/) explains why the heart and a little bitterness belong together.
+- What a made sun does to the spirit in the shortest month, and the hour of real daylight it cannot replace: [The Lights Come On at 4:37](/blog/christmas-lights-dark-hour/).
