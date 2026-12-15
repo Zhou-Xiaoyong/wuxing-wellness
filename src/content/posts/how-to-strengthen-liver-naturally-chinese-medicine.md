@@ -104,3 +104,4 @@ Four or more, and the empty half is worth working on before the moving half. Two
 - The cup built on the same two herbs, for the evenings you want something warm: [Goji & Red Date Tea](/recipes/goji-red-date-tea/).
 - The organ that keeps that stored blood inside the pipes: [How to Support the Spleen](/blog/how-to-support-spleen-chinese-medicine/).
 - Where stored blood is actually spent, and how fast: [Why Your Eyes Feel Like Sand by Cyber Monday](/blog/cyber-monday-screen-fatigue/) works through three days of screen hours and the evening that resets it.
+- Before filling anything, the sorting question: [Signs of a Weak Liver in Chinese Medicine](/blog/signs-of-weak-liver-chinese-medicine/) separates the two empties from a liver that is merely stuck.

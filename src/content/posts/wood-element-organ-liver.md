@@ -117,3 +117,4 @@ Four or more checks suggests the liver is a loud voice in your system. One or tw
 - The quick answer: [What Element Is Anger?](/blog/what-element-is-anger/) — Wood, because the liver is Wood.
 - Curious how flavor feeds Wood? [Sour Taste in Chinese Medicine](/blog/sour-taste-chinese-medicine-liver/) explains why the liver and a little pucker go together.
 - The grocery version of this organ: [Green Foods for the Liver](/blog/green-foods-liver-tcm/) covers the Wood-green foods Chinese medicine leans on.
+- Is yours weak, or simply stuck? [Signs of a Weak Liver in Chinese Medicine](/blog/signs-of-weak-liver-chinese-medicine/) gives the old fear-versus-anger sort and the three surfaces to check in a mirror.
