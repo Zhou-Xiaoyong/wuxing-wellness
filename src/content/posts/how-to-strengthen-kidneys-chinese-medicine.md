@@ -97,3 +97,4 @@ Four or more, and the slow tissues deserve a look before anything else here. Two
 - For the sealing job underneath all this: [How to Balance the Water Element](/blog/how-to-balance-water-element/).
 - The organ page, for the emotional half: [Water Element and the Kidneys](/blog/water-element-organ-kidneys/).
 - The pot for the season: [Winter Kidney Black Bean Soup](/recipes/winter-kidney-black-bean-soup/).
+- If you are not yet sure the empty is cold rather than hot: [Signs of Weak Kidney Energy](/blog/signs-of-weak-kidney-energy-tcm/).
