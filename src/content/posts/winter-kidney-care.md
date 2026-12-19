@@ -62,7 +62,7 @@ Skip the icy smoothies and the 6 a.m. outdoor run in the dark. Warm, cooked, dee
 In this model the kidneys sit low in the back, and cold "attacks from below." Two cheap habits:
 
 - **Keep the lower back and feet warm.** A scarf for the lower back on bitter days isn't precious — it's the tradition.
-- **Feet up, screens off, earlier.** The [water-element guide to sleep](/blog/sleep-water-element/) goes deeper, but the short version is: winter sleep is medicine, and the kidneys do their best repair work before midnight.
+- **Feet up, screens off, earlier.** The [water-element guide to sleep](/blog/sleep-water-element/) goes deeper, but the short version is: winter sleep is medicine, and the kidneys do their best repair work before midnight. The old texts give that hour a reason, and [the 24 hours of Christmas Eve](/blog/christmas-eve-reset/) are the night most households cross it awake.
 
 ## Rest is the treatment
 

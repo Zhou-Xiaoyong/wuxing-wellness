@@ -84,3 +84,4 @@ One caveat. Waking at three every night for a month, with or without a party, is
 - The whole season in one place, with its organ, its flavor and its rhythm: [The Water Element](/elements/water/).
 - The kettle side of the same argument, for the nights when the house is cold and the party is over: [Best Warming Tea for Winter](/blog/best-warming-tea-winter/).
 - Why the winter instruction is to bank rather than burn, and what a week of it looks like: [Winter Kidney Care](/blog/winter-kidney-care/).
+- The night that list of late nights is really about, hour by hour: [The Small Solstice](/blog/christmas-eve-reset/).
