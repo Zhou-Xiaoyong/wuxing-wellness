@@ -98,6 +98,7 @@ Four or more, and the pattern deserves a blood count before a grocery list. Two 
 ## Where to go next
 
 - The spleen's other jobs, and its widest window of the day: [Earth Element & the Spleen](/blog/earth-element-organ-spleen/).
+- Which way a weak center fails, sitting or sinking, and what the lips report: [Signs of Weak Spleen Qi](/blog/signs-of-weak-spleen-qi/).
 - How much the center takes at one sitting: [How to Balance the Earth Element](/blog/how-to-balance-earth-element/).
 - Where the grain half of that job ends up, in the chest: [How to Strengthen the Lungs](/blog/how-to-strengthen-lungs-chinese-medicine/).
 - The other half of this pair, where blood is stored: [How to Strengthen the Liver](/blog/how-to-strengthen-liver-naturally-chinese-medicine/).
